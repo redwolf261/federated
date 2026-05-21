@@ -56,8 +56,8 @@ class TrainingConfig:
             raise ValueError("cluster_center_warmup_rounds must be positive")
         if self.max_samples_per_client is not None and self.max_samples_per_client <= 0:
             raise ValueError("max_samples_per_client must be positive when set")
-        if self.aggregation_mode not in {"prototype", "fedavg", "fedprox"}:
-            raise ValueError("aggregation_mode must be one of: 'prototype', 'fedavg', 'fedprox'")
+        if self.aggregation_mode not in {"prototype", "fedavg", "fedprox", "moon"}:
+            raise ValueError("aggregation_mode must be one of: 'prototype', 'fedavg', 'fedprox', 'moon'")
         if self.fedprox_mu < 0.0:
             raise ValueError("fedprox_mu must be non-negative")
         if self.early_stopping_patience < 0:

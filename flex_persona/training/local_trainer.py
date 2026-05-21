@@ -18,6 +18,11 @@ class LocalTrainer:
         self._optimizer: torch.optim.Optimizer | None = None
         self._optimizer_signature: tuple[float, float] | None = None
 
+    def reset_optimizer(self) -> None:
+        """Force-drop cached optimizer. Call after load_state_dict (FedAvg/MOON)."""
+        self._optimizer = None
+        self._optimizer_signature = None
+
     def _get_optimizer(
         self,
         model: ClientModel,
@@ -44,7 +49,10 @@ class LocalTrainer:
         weight_decay: float,
         fedprox_mu: float = 0.0,
         reference_state: dict[str, torch.Tensor] | None = None,
+        fresh_optimizer: bool = False,
     ) -> dict[str, float]:
+        if fresh_optimizer:
+            self.reset_optimizer()
         model.train()
         optimizer = self._get_optimizer(model, learning_rate=learning_rate, weight_decay=weight_decay)
 

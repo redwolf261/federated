@@ -41,7 +41,7 @@ class FederatedSimulator:
         self._client_bundles = []
         self.clients = self._build_clients()
         self._global_state: dict[str, torch.Tensor] | None = None
-        if self.config.training.aggregation_mode in {"fedavg", "fedprox"}:
+        if self.config.training.aggregation_mode in {"fedavg", "fedprox", "moon"}:
             self._validate_fedavg_compatibility()
             self._synchronize_fedavg_initial_state()
         self.server = Server(
@@ -305,7 +305,7 @@ class FederatedSimulator:
                 "ablation_mode": "no_prototype_sharing",
                 "note": "No prototype exchange performed",
             }
-        elif self.config.training.aggregation_mode in {"fedavg", "fedprox"}:
+        elif self.config.training.aggregation_mode in {"fedavg", "fedprox", "moon"}:
 
             client_states: list[dict[str, torch.Tensor]] = []
             sample_counts: list[int] = []
@@ -330,6 +330,10 @@ class FederatedSimulator:
             s2c_round_bytes = 0
             for client in self.clients:
                 client.model.load_state_dict(global_state, strict=True)
+                # Reset Adam optimizer so next round starts with fresh momentum buffers.
+                # Without this, the cached optimizer holds stale tensor references
+                # from before load_state_dict, causing near-zero gradient updates.
+                client.local_trainer.reset_optimizer()
                 model_bytes = self._state_float32_bytes(global_state)
                 s2c_round_bytes += model_bytes
 
