@@ -1,0 +1,112 @@
+{
+  "A": {
+    "id": "A",
+    "label": "Animals",
+    "color": "#22d39a",
+    "dominant_classes": ["cat", "dog", "deer", "horse"],
+    "class_distribution": {
+      "cat": 0.28,
+      "dog": 0.25,
+      "deer": 0.15,
+      "horse": 0.12,
+      "bird": 0.10,
+      "frog": 0.05,
+      "airplane": 0.02,
+      "automobile": 0.01,
+      "ship": 0.01,
+      "truck": 0.01
+    },
+    "corruption": null,
+    "corruption_intensity": 0,
+    "description": "Specializes in animal images",
+    "unseen": false
+  },
+  "B": {
+    "id": "B",
+    "label": "Vehicles",
+    "color": "#3b9eff",
+    "dominant_classes": ["truck", "automobile", "ship", "airplane"],
+    "class_distribution": {
+      "truck": 0.30,
+      "automobile": 0.28,
+      "ship": 0.20,
+      "airplane": 0.15,
+      "cat": 0.02,
+      "dog": 0.02,
+      "bird": 0.01,
+      "deer": 0.01,
+      "horse": 0.01,
+      "frog": 0.00
+    },
+    "corruption": null,
+    "corruption_intensity": 0,
+    "description": "Specializes in vehicle images",
+    "unseen": false
+  },
+  "C": {
+    "id": "C",
+    "label": "Noisy Data",
+    "color": "#ff8c42",
+    "dominant_classes": ["all"],
+    "class_distribution": {
+      "airplane": 0.10,
+      "automobile": 0.10,
+      "bird": 0.10,
+      "cat": 0.10,
+      "deer": 0.10,
+      "dog": 0.10,
+      "frog": 0.10,
+      "horse": 0.10,
+      "ship": 0.10,
+      "truck": 0.10
+    },
+    "corruption": "noise",
+    "corruption_intensity": 0.7,
+    "description": "Mixed distribution with Gaussian noise",
+    "unseen": false
+  },
+  "D": {
+    "id": "D",
+    "label": "Brightness Shift",
+    "color": "#fbbf24",
+    "dominant_classes": ["all"],
+    "class_distribution": {
+      "airplane": 0.10,
+      "automobile": 0.10,
+      "bird": 0.10,
+      "cat": 0.10,
+      "deer": 0.10,
+      "dog": 0.10,
+      "frog": 0.10,
+      "horse": 0.10,
+      "ship": 0.10,
+      "truck": 0.10
+    },
+    "corruption": "brightness",
+    "corruption_intensity": 0.6,
+    "description": "Mixed distribution with brightness shift",
+    "unseen": false
+  },
+  "E": {
+    "id": "E",
+    "label": "Unseen Client",
+    "color": "#a78bfa",
+    "dominant_classes": ["bird", "ship", "frog"],
+    "class_distribution": {
+      "bird": 0.35,
+      "ship": 0.30,
+      "frog": 0.25,
+      "airplane": 0.05,
+      "truck": 0.03,
+      "cat": 0.01,
+      "dog": 0.01,
+      "automobile": 0.00,
+      "deer": 0.00,
+      "horse": 0.00
+    },
+    "corruption": null,
+    "corruption_intensity": 0,
+    "description": "Never seen during training — distribution shift demo",
+    "unseen": true
+  }
+}

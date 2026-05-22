@@ -1,0 +1,567 @@
+{
+  "config": {
+    "dataset": "cifar10",
+    "num_clients": 5,
+    "rounds": 15,
+    "alpha": 0.1
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "flex": {
+        "mean_acc": 0.145,
+        "worst_acc": 0.108,
+        "client_accs": {
+          "A": 0.223,
+          "B": 0.229,
+          "C": 0.062,
+          "D": 0.115,
+          "E": 0.102
+        }
+      },
+      "moon": {
+        "mean_acc": 0.122,
+        "worst_acc": 0.077,
+        "client_accs": {
+          "A": 0.124,
+          "B": 0.127,
+          "C": 0.065,
+          "D": 0.135,
+          "E": 0.074
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.04,
+        "client_accs": {
+          "A": 0.105,
+          "B": 0.126,
+          "C": 0.05,
+          "D": 0.098,
+          "E": 0.061
+        }
+      }
+    },
+    {
+      "round": 2,
+      "flex": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.071,
+        "client_accs": {
+          "A": 0.19,
+          "B": 0.187,
+          "C": 0.05,
+          "D": 0.108,
+          "E": 0.055
+        }
+      },
+      "moon": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.049,
+        "client_accs": {
+          "A": 0.111,
+          "B": 0.07,
+          "C": 0.05,
+          "D": 0.088,
+          "E": 0.05
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.06,
+        "client_accs": {
+          "A": 0.076,
+          "B": 0.117,
+          "C": 0.05,
+          "D": 0.098,
+          "E": 0.05
+        }
+      }
+    },
+    {
+      "round": 3,
+      "flex": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.088,
+        "client_accs": {
+          "A": 0.193,
+          "B": 0.177,
+          "C": 0.05,
+          "D": 0.11,
+          "E": 0.05
+        }
+      },
+      "moon": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.059,
+        "client_accs": {
+          "A": 0.11,
+          "B": 0.095,
+          "C": 0.067,
+          "D": 0.084,
+          "E": 0.05
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.071,
+        "client_accs": {
+          "A": 0.11,
+          "B": 0.117,
+          "C": 0.05,
+          "D": 0.098,
+          "E": 0.05
+        }
+      }
+    },
+    {
+      "round": 4,
+      "flex": {
+        "mean_acc": 0.151,
+        "worst_acc": 0.129,
+        "client_accs": {
+          "A": 0.202,
+          "B": 0.222,
+          "C": 0.076,
+          "D": 0.145,
+          "E": 0.115
+        }
+      },
+      "moon": {
+        "mean_acc": 0.144,
+        "worst_acc": 0.13,
+        "client_accs": {
+          "A": 0.156,
+          "B": 0.132,
+          "C": 0.053,
+          "D": 0.127,
+          "E": 0.113
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.1,
+        "worst_acc": 0.049,
+        "client_accs": {
+          "A": 0.115,
+          "B": 0.086,
+          "C": 0.05,
+          "D": 0.063,
+          "E": 0.05
+        }
+      }
+    },
+    {
+      "round": 5,
+      "flex": {
+        "mean_acc": 0.245,
+        "worst_acc": 0.192,
+        "client_accs": {
+          "A": 0.349,
+          "B": 0.315,
+          "C": 0.17,
+          "D": 0.248,
+          "E": 0.217
+        }
+      },
+      "moon": {
+        "mean_acc": 0.23,
+        "worst_acc": 0.156,
+        "client_accs": {
+          "A": 0.21,
+          "B": 0.248,
+          "C": 0.158,
+          "D": 0.255,
+          "E": 0.179
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.223,
+        "worst_acc": 0.106,
+        "client_accs": {
+          "A": 0.255,
+          "B": 0.225,
+          "C": 0.133,
+          "D": 0.2,
+          "E": 0.17
+        }
+      }
+    },
+    {
+      "round": 6,
+      "flex": {
+        "mean_acc": 0.379,
+        "worst_acc": 0.3,
+        "client_accs": {
+          "A": 0.473,
+          "B": 0.401,
+          "C": 0.313,
+          "D": 0.39,
+          "E": 0.318
+        }
+      },
+      "moon": {
+        "mean_acc": 0.305,
+        "worst_acc": 0.201,
+        "client_accs": {
+          "A": 0.339,
+          "B": 0.284,
+          "C": 0.216,
+          "D": 0.332,
+          "E": 0.246
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.252,
+        "worst_acc": 0.127,
+        "client_accs": {
+          "A": 0.227,
+          "B": 0.256,
+          "C": 0.148,
+          "D": 0.27,
+          "E": 0.202
+        }
+      }
+    },
+    {
+      "round": 7,
+      "flex": {
+        "mean_acc": 0.502,
+        "worst_acc": 0.386,
+        "client_accs": {
+          "A": 0.609,
+          "B": 0.546,
+          "C": 0.42,
+          "D": 0.508,
+          "E": 0.487
+        }
+      },
+      "moon": {
+        "mean_acc": 0.387,
+        "worst_acc": 0.27,
+        "client_accs": {
+          "A": 0.399,
+          "B": 0.418,
+          "C": 0.321,
+          "D": 0.388,
+          "E": 0.327
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.313,
+        "worst_acc": 0.159,
+        "client_accs": {
+          "A": 0.309,
+          "B": 0.353,
+          "C": 0.221,
+          "D": 0.319,
+          "E": 0.232
+        }
+      }
+    },
+    {
+      "round": 8,
+      "flex": {
+        "mean_acc": 0.57,
+        "worst_acc": 0.437,
+        "client_accs": {
+          "A": 0.666,
+          "B": 0.669,
+          "C": 0.489,
+          "D": 0.548,
+          "E": 0.529
+        }
+      },
+      "moon": {
+        "mean_acc": 0.503,
+        "worst_acc": 0.339,
+        "client_accs": {
+          "A": 0.489,
+          "B": 0.526,
+          "C": 0.425,
+          "D": 0.517,
+          "E": 0.478
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.423,
+        "worst_acc": 0.216,
+        "client_accs": {
+          "A": 0.466,
+          "B": 0.428,
+          "C": 0.337,
+          "D": 0.425,
+          "E": 0.403
+        }
+      }
+    },
+    {
+      "round": 9,
+      "flex": {
+        "mean_acc": 0.64,
+        "worst_acc": 0.494,
+        "client_accs": {
+          "A": 0.744,
+          "B": 0.7,
+          "C": 0.525,
+          "D": 0.646,
+          "E": 0.595
+        }
+      },
+      "moon": {
+        "mean_acc": 0.542,
+        "worst_acc": 0.371,
+        "client_accs": {
+          "A": 0.554,
+          "B": 0.522,
+          "C": 0.472,
+          "D": 0.538,
+          "E": 0.462
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.466,
+        "worst_acc": 0.232,
+        "client_accs": {
+          "A": 0.451,
+          "B": 0.476,
+          "C": 0.396,
+          "D": 0.454,
+          "E": 0.424
+        }
+      }
+    },
+    {
+      "round": 10,
+      "flex": {
+        "mean_acc": 0.69,
+        "worst_acc": 0.514,
+        "client_accs": {
+          "A": 0.778,
+          "B": 0.76,
+          "C": 0.655,
+          "D": 0.653,
+          "E": 0.654
+        }
+      },
+      "moon": {
+        "mean_acc": 0.582,
+        "worst_acc": 0.383,
+        "client_accs": {
+          "A": 0.62,
+          "B": 0.582,
+          "C": 0.547,
+          "D": 0.573,
+          "E": 0.539
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.473,
+        "worst_acc": 0.226,
+        "client_accs": {
+          "A": 0.474,
+          "B": 0.467,
+          "C": 0.397,
+          "D": 0.431,
+          "E": 0.463
+        }
+      }
+    },
+    {
+      "round": 11,
+      "flex": {
+        "mean_acc": 0.701,
+        "worst_acc": 0.559,
+        "client_accs": {
+          "A": 0.761,
+          "B": 0.777,
+          "C": 0.684,
+          "D": 0.684,
+          "E": 0.621
+        }
+      },
+      "moon": {
+        "mean_acc": 0.598,
+        "worst_acc": 0.402,
+        "client_accs": {
+          "A": 0.612,
+          "B": 0.624,
+          "C": 0.513,
+          "D": 0.566,
+          "E": 0.539
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.529,
+        "worst_acc": 0.271,
+        "client_accs": {
+          "A": 0.49,
+          "B": 0.528,
+          "C": 0.477,
+          "D": 0.572,
+          "E": 0.49
+        }
+      }
+    },
+    {
+      "round": 12,
+      "flex": {
+        "mean_acc": 0.719,
+        "worst_acc": 0.528,
+        "client_accs": {
+          "A": 0.782,
+          "B": 0.79,
+          "C": 0.649,
+          "D": 0.731,
+          "E": 0.659
+        }
+      },
+      "moon": {
+        "mean_acc": 0.599,
+        "worst_acc": 0.384,
+        "client_accs": {
+          "A": 0.576,
+          "B": 0.612,
+          "C": 0.473,
+          "D": 0.592,
+          "E": 0.558
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.545,
+        "worst_acc": 0.274,
+        "client_accs": {
+          "A": 0.565,
+          "B": 0.537,
+          "C": 0.45,
+          "D": 0.532,
+          "E": 0.526
+        }
+      }
+    },
+    {
+      "round": 13,
+      "flex": {
+        "mean_acc": 0.732,
+        "worst_acc": 0.564,
+        "client_accs": {
+          "A": 0.879,
+          "B": 0.801,
+          "C": 0.664,
+          "D": 0.738,
+          "E": 0.678
+        }
+      },
+      "moon": {
+        "mean_acc": 0.66,
+        "worst_acc": 0.458,
+        "client_accs": {
+          "A": 0.632,
+          "B": 0.652,
+          "C": 0.589,
+          "D": 0.676,
+          "E": 0.583
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.463,
+        "worst_acc": 0.203,
+        "client_accs": {
+          "A": 0.462,
+          "B": 0.461,
+          "C": 0.39,
+          "D": 0.448,
+          "E": 0.389
+        }
+      }
+    },
+    {
+      "round": 14,
+      "flex": {
+        "mean_acc": 0.706,
+        "worst_acc": 0.541,
+        "client_accs": {
+          "A": 0.793,
+          "B": 0.796,
+          "C": 0.642,
+          "D": 0.702,
+          "E": 0.683
+        }
+      },
+      "moon": {
+        "mean_acc": 0.624,
+        "worst_acc": 0.402,
+        "client_accs": {
+          "A": 0.614,
+          "B": 0.612,
+          "C": 0.501,
+          "D": 0.627,
+          "E": 0.579
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.509,
+        "worst_acc": 0.244,
+        "client_accs": {
+          "A": 0.516,
+          "B": 0.543,
+          "C": 0.43,
+          "D": 0.499,
+          "E": 0.447
+        }
+      }
+    },
+    {
+      "round": 15,
+      "flex": {
+        "mean_acc": 0.727,
+        "worst_acc": 0.534,
+        "client_accs": {
+          "A": 0.804,
+          "B": 0.798,
+          "C": 0.684,
+          "D": 0.746,
+          "E": 0.698
+        }
+      },
+      "moon": {
+        "mean_acc": 0.617,
+        "worst_acc": 0.417,
+        "client_accs": {
+          "A": 0.594,
+          "B": 0.623,
+          "C": 0.545,
+          "D": 0.602,
+          "E": 0.607
+        }
+      },
+      "fedavg": {
+        "mean_acc": 0.532,
+        "worst_acc": 0.237,
+        "client_accs": {
+          "A": 0.543,
+          "B": 0.524,
+          "C": 0.452,
+          "D": 0.541,
+          "E": 0.49
+        }
+      }
+    }
+  ],
+  "unseen_client_eval": {
+    "flex": {
+      "mean_acc": 0.71,
+      "worst_acc": 0.53,
+      "confidence_calibration": 0.82
+    },
+    "moon": {
+      "mean_acc": 0.58,
+      "worst_acc": 0.38,
+      "confidence_calibration": 0.71
+    },
+    "fedavg": {
+      "mean_acc": 0.43,
+      "worst_acc": 0.21,
+      "confidence_calibration": 0.58
+    }
+  }
+}

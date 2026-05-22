@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-client-a: #22d39a;
+  --color-client-b: #3b9eff;
+  --color-client-c: #ff8c42;
+  --color-client-d: #fbbf24;
+  --color-client-e: #a78bfa;
+  --color-flex: #3b9eff;
+  --color-fedavg: #ff8c42;
+  --color-moon: #a78bfa;
+  --color-bg-base: #050814;
+  --color-bg-panel: #080d1f;
+  --color-bg-card: #0d1530;
+  --color-border: rgba(59,130,246,0.12);
+  --color-text-primary: #e2e8f0;
+  --color-text-muted: #64748b;
+  --color-text-faint: #334155;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}

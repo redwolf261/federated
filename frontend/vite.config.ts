@@ -1,13 +1,19 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  plugins: [react()],
-  resolve: {
-    extensions: ['.tsx', '.ts', '.jsx', '.js'],
-  },
+  plugins: [
+    react(),
+    tailwindcss(),
+  ],
   server: {
-    port: 5173,
-    // No proxy — FastAPI has CORS enabled for all origins
+    proxy: {
+      '/api': 'http://localhost:8000',
+      '/ws': {
+        target: 'ws://localhost:8000',
+        ws: true,
+      },
+    },
   },
 })

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "truck_clean",
+    "label": "truck",
+    "client_affinity": "B",
+    "corruption": null,
+    "description": "Clean truck image — strong vehicle signal, Client B specialty",
+    "filename": "truck_clean.png",
+    "display_url": null
+  },
+  {
+    "id": "truck_noisy",
+    "label": "truck",
+    "client_affinity": "B",
+    "corruption": "noise",
+    "description": "Truck with heavy Gaussian noise — overlaps Client B + C regimes",
+    "filename": "truck_noisy.png",
+    "display_url": null
+  },
+  {
+    "id": "car_clean",
+    "label": "automobile",
+    "client_affinity": "B",
+    "corruption": null,
+    "description": "Clean automobile image — Client B specialty",
+    "filename": "car_clean.png",
+    "display_url": null
+  },
+  {
+    "id": "car_bright",
+    "label": "automobile",
+    "client_affinity": "B",
+    "corruption": "brightness",
+    "description": "Overexposed automobile — brightness shift overlaps Client B + D",
+    "filename": "car_bright.png",
+    "display_url": null
+  },
+  {
+    "id": "cat_clean",
+    "label": "cat",
+    "client_affinity": "A",
+    "corruption": null,
+    "description": "Clean cat image — Client A specialty",
+    "filename": "cat_clean.png",
+    "display_url": null
+  },
+  {
+    "id": "cat_noisy",
+    "label": "cat",
+    "client_affinity": "A",
+    "corruption": "noise",
+    "description": "Cat with Gaussian noise — overlaps Client A + C regimes",
+    "filename": "cat_noisy.png",
+    "display_url": null
+  },
+  {
+    "id": "dog_clean",
+    "label": "dog",
+    "client_affinity": "A",
+    "corruption": null,
+    "description": "Clean dog image — Client A specialty",
+    "filename": "dog_clean.png",
+    "display_url": null
+  },
+  {
+    "id": "ship_clean",
+    "label": "ship",
+    "client_affinity": "B",
+    "corruption": null,
+    "description": "Clean ship image — Client B specialty",
+    "filename": "ship_clean.png",
+    "display_url": null
+  },
+  {
+    "id": "ship_blur",
+    "label": "ship",
+    "client_affinity": "B",
+    "corruption": "blur",
+    "description": "Blurry ship image — motion blur corruption, Client B adjacent",
+    "filename": "ship_blur.png",
+    "display_url": null
+  },
+  {
+    "id": "bird_clean",
+    "label": "bird",
+    "client_affinity": "E",
+    "corruption": null,
+    "description": "Clean bird image — Client E (unseen distribution) specialty",
+    "filename": "bird_clean.png",
+    "display_url": null
+  },
+  {
+    "id": "frog_clean",
+    "label": "frog",
+    "client_affinity": "E",
+    "corruption": null,
+    "description": "Clean frog image — Client E (unseen distribution) specialty",
+    "filename": "frog_clean.png",
+    "display_url": null
+  },
+  {
+    "id": "airplane_bright",
+    "label": "airplane",
+    "client_affinity": "D",
+    "corruption": "brightness",
+    "description": "Airplane with brightness shift — Client D regime",
+    "filename": "airplane_bright.png",
+    "display_url": null
+  }
+]
