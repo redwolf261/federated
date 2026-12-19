@@ -1,3 +1,60 @@
+<div align="center">
+
+# FLEX-Persona
+## Representation-Based Federated Learning for Heterogeneous Non-IID Clients
+
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.2%2B-red.svg)](https://pytorch.org/)
+[![FastAPI](https://img.shields.io/badge/Backend-FastAPI%20%2B%20WebSocket-009688.svg)](https://fastapi.tiangolo.com/)
+[![React 19](https://img.shields.io/badge/Observatory-React%2019%20%2B%20D3-61DAFB.svg)](https://react.dev/)
+
+**Cross-Architecture Federated Learning (`SmallCNN`, `ResNet8`, `MLP`) with Spectral Clustering, Wasserstein Guidance &amp; Real-Time Observatory UI**
+
+[Highlights](#-highlights) • [Architecture](#-architecture) • [Benchmarks](#-verified-benchmarks) • [Ablation Honesty](#-scientific-honesty--ablation-findings) • [Full Documentation](#flex-persona)
+
+</div>
+
+---
+
+## 🌟 Highlights
+
+- **+45.11 pp Non-IID Gain (`α=0.05`)**: **87.59%** mean accuracy vs. **42.48%** `fedavg_sgd` on CIFAR-10
+- **Worst-Client Protection**: **74.25%** worst-client accuracy at `α=0.05` vs. **6.25%** `fedavg_sgd`
+- **Model-Heterogeneous Collaboration**: Clients keep private backbones (`SmallCNN`, `ResNet8`, `MLP`) and share compact L2-normalized prototypes instead of full weights
+- **Real-Time FL Observatory**: FastAPI + WebSocket backend driving a React 19 + TypeScript + D3 topology graph, drift heatmap, and interactive CIFAR-10 corruption demo
+- **Honest Mechanistic Isolation**: Blocks F/G/H (`54+` controlled runs) isolated what *actually* drives the accuracy gain
+
+## 🏗️ Architecture
+
+```text
+Heterogeneous Clients (SmallCNN / ResNet8 / MLP)
+   ↓
+L2-Normalized AdapterNetwork → Per-Class PrototypeDistribution + Feature Means
+   ↓
+Server: SpectralClusterer (GraphLaplacian + KMeans) + Wasserstein Distance (POT)
+   ↓
+ClusterAwareTrainer (AMP + Cosine Alignment + Warmup) → Real-Time WebSocket Observatory
+```
+
+## 📈 Verified Benchmarks (CIFAR-10, 10 Clients, 20 Rounds)
+
+| Regime (Dirichlet `α`) | FLEX Mean Acc | FedAvg Mean Acc | Note |
+| :--- | :---: | :---: | :--- |
+| **`α = 0.05` (Extreme Non-IID)** | **0.8759** | 0.4248 | Worst-client: **`0.7425` vs. `0.0625`** |
+| **`α = 0.1`** | **0.8075** | 0.5225 | `+0.2850` gain |
+| **`α = 0.5`** | **0.6867** | 0.5283 | `+0.1584` gain |
+| **`α = 10.0` (Near-IID)** | 0.4520 | **0.5372** | FedAvg wins under IID |
+
+## 🔬 Scientific Honesty &amp; Ablation Findings
+
+Controlled isolation experiments (**Blocks F, G, H** at `α = 0.1`) revealed that the ~30–35 pp accuracy gain over `fedavg_sgd` (`0.4715`) is driven primarily by the **backbone + adapter + classifier architecture**, not cross-client prototype sharing:
+- `flex_full`: `0.7892` mean · `0.6379` worst
+- `flex_no_prototype_sharing`: `0.7891` mean (`+0.01%` delta)
+- `flex_random_projection` (fixed orthogonal): **`0.8061`** mean · **`0.6402`** worst
+- `flex_no_guidance`: `0.7853` mean (~`45%` faster: `194s` vs. `357s`)
+
+---
+
 # FLEX-Persona
 
 A comprehensive **federated learning framework** designed to enable collaborative model training across heterogeneous clients with non-IID data, while preserving data privacy.
